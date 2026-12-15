@@ -1,0 +1,5 @@
+[
+  { "id": "r001", "name": "Мама", "relationship": "parent", "gender": "female", "birthday": "1976-01-12", "interests": ["plants", "cooking", "reading"], "notes": "Любить чай з м'ятою та квіти на підвіконні", "createdAt": "2026-11-20T09:00:00.000Z" },
+  { "id": "r002", "name": "Андрій", "relationship": "friend", "gender": "male", "birthday": "2006-02-03", "interests": ["games", "tech", "music"], "notes": "Збирає механічні клавіатури", "createdAt": "2026-11-20T09:05:00.000Z" },
+  { "id": "r003", "name": "Соломія", "relationship": "sibling", "gender": "female", "birthday": "2011-12-27", "interests": ["art", "photo", "fashion"], "notes": "Малює скетчі та мріє про камеру миттєвого друку", "createdAt": "2026-11-20T09:10:00.000Z" }
+]

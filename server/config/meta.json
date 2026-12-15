@@ -1,0 +1,69 @@
+{
+  "categories": [
+    { "key": "gadgets", "label": "Гаджети та техніка", "icon": "🎧" },
+    { "key": "books", "label": "Книги та навчання", "icon": "📚" },
+    { "key": "sport", "label": "Спорт і здоров'я", "icon": "🏃" },
+    { "key": "home", "label": "Дім і затишок", "icon": "🏠" },
+    { "key": "kitchen", "label": "Кухня та смаколики", "icon": "🍳" },
+    { "key": "beauty", "label": "Краса та догляд", "icon": "💄" },
+    { "key": "hobby", "label": "Хобі та творчість", "icon": "🎨" },
+    { "key": "experience", "label": "Враження", "icon": "🎟️" },
+    { "key": "fashion", "label": "Одяг та аксесуари", "icon": "👜" },
+    { "key": "games", "label": "Ігри та розваги", "icon": "🎲" }
+  ],
+  "interests": [
+    { "key": "tech", "label": "Технології" },
+    { "key": "reading", "label": "Читання" },
+    { "key": "sport", "label": "Спорт" },
+    { "key": "cooking", "label": "Кулінарія" },
+    { "key": "music", "label": "Музика" },
+    { "key": "travel", "label": "Подорожі" },
+    { "key": "art", "label": "Мистецтво" },
+    { "key": "games", "label": "Ігри" },
+    { "key": "beauty", "label": "Краса" },
+    { "key": "fashion", "label": "Мода" },
+    { "key": "home", "label": "Дім і інтер'єр" },
+    { "key": "plants", "label": "Рослини та сад" },
+    { "key": "photo", "label": "Фото та відео" },
+    { "key": "cinema", "label": "Кіно та серіали" },
+    { "key": "health", "label": "Здоров'я" },
+    { "key": "auto", "label": "Авто" },
+    { "key": "pets", "label": "Тварини" },
+    { "key": "coffee", "label": "Кава та чай" },
+    { "key": "science", "label": "Наука" },
+    { "key": "handmade", "label": "Рукоділля" }
+  ],
+  "occasions": [
+    { "key": "birthday", "label": "День народження" },
+    { "key": "new_year", "label": "Новий рік / Різдво" },
+    { "key": "valentine", "label": "День закоханих" },
+    { "key": "anniversary", "label": "Річниця" },
+    { "key": "wedding", "label": "Весілля" },
+    { "key": "graduation", "label": "Випускний" },
+    { "key": "housewarming", "label": "Новосілля" },
+    { "key": "march8", "label": "8 березня" },
+    { "key": "defenders_day", "label": "День захисників" },
+    { "key": "no_reason", "label": "Без приводу" }
+  ],
+  "relationships": [
+    { "key": "partner", "label": "Кохана людина" },
+    { "key": "friend", "label": "Друг / подруга" },
+    { "key": "parent", "label": "Батьки" },
+    { "key": "sibling", "label": "Брат / сестра" },
+    { "key": "colleague", "label": "Колега" },
+    { "key": "child", "label": "Дитина" },
+    { "key": "grandparent", "label": "Бабуся / дідусь" }
+  ],
+  "types": [
+    { "key": "thing", "label": "Річ" },
+    { "key": "experience", "label": "Враження" },
+    { "key": "diy", "label": "Своїми руками" },
+    { "key": "digital", "label": "Цифровий" },
+    { "key": "consumable", "label": "Смаколики / витратні" }
+  ],
+  "genders": [
+    { "key": "any", "label": "Не важливо" },
+    { "key": "male", "label": "Чоловік" },
+    { "key": "female", "label": "Жінка" }
+  ]
+}

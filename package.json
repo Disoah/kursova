@@ -1,0 +1,27 @@
+{
+  "name": "gift-ideas-generator",
+  "version": "1.0.0",
+  "description": "Вебзастосунок «Генератор ідей для подарунків» (курсова робота з дисципліни «Веб-технології та веб-дизайн»)",
+  "private": true,
+  "type": "module",
+  "author": "Дідоха Василь Ігорович, гр. ОІ-35",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "postinstall": "npm install --prefix client",
+    "build": "npm run build --prefix client",
+    "start": "node server/index.js",
+    "serve": "npm run build && npm start",
+    "dev": "concurrently -n server,client -c green,cyan \"node --watch server/index.js\" \"npm run dev --prefix client\"",
+    "test": "node --test server/tests/recommender.test.js server/tests/calendar.test.js server/tests/validators.test.js server/tests/api.test.js",
+    "seed": "node server/scripts/seed.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
